@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Para ela ❤️</title>
+
+<link rel="stylesheet" href="styles.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@300;500&display=swap" rel="stylesheet">
+
+</head>
+
+
+<body>
+
+
+<div id="fundo">
+
+<div class="caixa">
+
+<h1>Oii futura esposa do titi ❤️</h1>
+
+
+<p>
+Você está preparada<br>
+pra responder<br>
+esses questionários?
+</p>
+
+
+<div class="botoes">
+
+
+<button id="simInicial">
+SIM ❤️
+</button>
+
+
+<button id="naoInicial">
+NÃO 😝
+</button>
+
+
+<button id="naoFinal" style="display:none;">
+NÃO 😝
+</button>
+
+
+<button id="simFinal" style="display:none;">
+SIM ❤️
+</button>
+
+
+</div>
+
+
+</div>
+
+</div>
+
+
+
+<div id="erro">
+
+
+<div class="popup">
+
+
+<button id="fechar">
+✖
+</button>
+
+
+<h2>
+ERRO ❌
+</h2>
+
+
+<p id="textoErro">
+Olhe de novo...
+acho que você clicou errado 😭
+</p>
+
+
+</div>
+
+
+</div>
+
+
+
+
+<div id="formulario">
+
+
+<div class="form-box">
+
+
+<h2>
+Primeiro preciso saber se é mesmo minha fefe ❤️
+</h2>
+
+
+<input
+type="text"
+id="nomeFefe"
+placeholder="Digite seu nome">
+
+
+<button id="tentarNome">
+Tentar
+</button>
+
+
+<p id="respostaNome"></p>
+
+
+<hr>
+
+
+
+<h2>
+Qual o seu nível de perfeição? ❤️
+</h2>
+
+
+<input
+type="number"
+id="nivelPerfeicao"
+placeholder="De 0 a 10"
+min="0"
+max="10"
+step="1">
+
+
+<button id="tentarPerfeicao">
+Tentar
+</button>
+
+
+<p id="respostaPerfeicao"></p>
+
+
+
+<div id="prosseguirArea">
+
+<p id="mensagemFinal">
+
+Muito bem ❤️
+
+</p>
+
+
+<button id="prosseguir">
+
+Prosseguir 🌸
+
+</button>
+
+
+</div>
+
+
+</div>
+
+
+</div>
+
+
+
+
+<div id="cenaPeonia">
+
+
+<div id="chao"></div>
+
+
+<div id="semente"></div>
+
+
+<div id="planta">
+
+
+<!-- ===== CAULE (SVG curvo com raízes) ===== -->
+<svg id="caule-svg" viewBox="0 0 160 280" preserveAspectRatio="none">
+
+  <defs>
+    <linearGradient id="gradCaule" gradientUnits="userSpaceOnUse" x1="65" y1="0" x2="100" y2="0">
+      <stop offset="0%" stop-color="#9ee87f"/>
+      <stop offset="30%" stop-color="#4caf5e"/>
+      <stop offset="65%" stop-color="#2e7d3f"/>
+      <stop offset="100%" stop-color="#1f5c2e"/>
+    </linearGradient>
+  </defs>
+
+  <path class="raiz" d="M80,272 Q52,274 24,266" stroke="#3d6b3a" stroke-width="8"/>
+  <path class="raiz" d="M80,273 Q110,276 138,269" stroke="#3d6b3a" stroke-width="8"/>
+  <path class="raiz" d="M79,273 Q62,280 44,284" stroke="#355c34" stroke-width="6"/>
+  <path class="raiz" d="M81,273 Q98,280 116,284" stroke="#355c34" stroke-width="6"/>
+  <path class="raiz" d="M80,274 Q78,281 74,288" stroke="#2e5230" stroke-width="5"/>
+  <path class="raiz" d="M80,274 Q83,281 88,288" stroke="#2e5230" stroke-width="5"/>
+
+  <path id="caule-path"
+    d="M80,272 C86,210 66,150 82,95 C92,60 74,30 80,2"
+    stroke="url(#gradCaule)"/>
+
+</svg>
+
+
+<div id="folhaEsquerda"></div>
+
+
+<div id="folhaDireita"></div>
+
+<div id="botaoFlor">
+
+            <div class="miniPetala"></div>
+
+</div>
+
+
+<!-- ===== FLOR (3 camadas de pétalas + miolo com estames) ===== -->
+<div id="flor">
+
+  <div class="petala-ext pe1"></div>
+  <div class="petala-ext pe2"></div>
+  <div class="petala-ext pe3"></div>
+  <div class="petala-ext pe4"></div>
+  <div class="petala-ext pe5"></div>
+  <div class="petala-ext pe6"></div>
+  <div class="petala-ext pe7"></div>
+  <div class="petala-ext pe8"></div>
+
+  <div class="petala-med pm1"></div>
+  <div class="petala-med pm2"></div>
+  <div class="petala-med pm3"></div>
+  <div class="petala-med pm4"></div>
+  <div class="petala-med pm5"></div>
+  <div class="petala-med pm6"></div>
+  <div class="petala-med pm7"></div>
+  <div class="petala-med pm8"></div>
+
+  <div class="petala-int pi1"></div>
+  <div class="petala-int pi2"></div>
+  <div class="petala-int pi3"></div>
+  <div class="petala-int pi4"></div>
+  <div class="petala-int pi5"></div>
+  <div class="petala-int pi6"></div>
+  <div class="petala-int pi7"></div>
+
+  <div class="miolo"></div>
+  <div class="estame" id="est1"></div>
+  <div class="estame" id="est2"></div>
+  <div class="estame" id="est3"></div>
+  <div class="estame" id="est4"></div>
+  <div class="estame" id="est5"></div>
+  <div class="estame" id="est6"></div>
+  <div class="estame" id="est7"></div>
+  <div class="estame" id="est8"></div>
+
+</div>
+
+
+</div>
+
+
+</div>
+
+
+<!-- ===== CENA DA CARTA ===== -->
+<div id="cenaCarta">
+
+  <div id="envelopeFechado">
+    <div class="envelope-corpo">
+      <div class="envelope-aba"></div>
+      <div class="selo">❤️</div>
+    </div>
+    <p class="dicaClique">Clique para abrir ✉️</p>
+  </div>
+
+  <div id="cartaAberta">
+    <div class="folha-carta">
+
+      <div id="galeriaCarta">
+        <img src="fefe.jpeg" alt="Nossa foto" class="fotoSlide ativa">
+        <img src="fe.jpeg" alt="Nossa foto" class="fotoSlide">
+        <img src="f.jpeg" alt="Nossa foto" class="fotoSlide">
+      </div>
+
+      <p id="mensagemCarta">
+        Minha princesa, queria dizer que você foi a maior benção na minha vida, uma pessoa que faz um efeito nela que eu não consigo nem expressar tudo que sinto direito, eu te amo de uma forma descomunal, desde o momento em que te conheci percebi que era você, e todos os nossos momentos eu percebo isso. Quando fico distante de ti só me vem você a cabeça e só fico pensando como vai ser quando eu estiver contigo novamente, esse sorriso contagiante esse cabelo brilhante esses olhos, toda você, tudo que te forma me enfeitiça e me faz te amar mais ainda, você é a garota mais incrível, maravilhosa, corajosa, forte, inteligente e pura que eu conheço, pra mim você é a mais especial do mundo, você faz seu namorado ter vontade e forças de querer ser melhor, pra mim e pra você, na real, por nós.
+EU TE AMO❤️❤️❤️
+      </p>
+
+    </div>
+  </div>
+
+</div>
+
+
+<script src="script.js"></script>
+
+
+</body>
+
+</html>

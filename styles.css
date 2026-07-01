@@ -1,0 +1,916 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+
+body{
+
+overflow:hidden;
+font-family:'Poppins',sans-serif;
+
+}
+
+
+
+/* =========================
+TELA INICIAL
+========================= */
+
+
+#fundo{
+
+width:100vw;
+height:100vh;
+
+display:flex;
+justify-content:center;
+align-items:center;
+
+background:
+linear-gradient(135deg,#ff9ec4,#ffd6e8,#ffeaf2);
+
+}
+
+
+
+.caixa{
+
+width:800px;
+min-height:600px;
+
+display:flex;
+flex-direction:column;
+
+justify-content:center;
+align-items:center;
+
+padding:40px;
+
+border-radius:30px;
+
+text-align:center;
+
+background:
+linear-gradient(
+rgba(255,255,255,.35),
+rgba(255,255,255,.35)
+),
+url("foto.jpg.jpeg");
+
+background-size:cover;
+background-position:center;
+
+box-shadow:0 0 25px rgba(0,0,0,.2);
+
+}
+
+
+
+h1{
+
+color:white;
+
+font-family:'Pacifico',cursive;
+
+font-size:48px;
+
+margin-bottom:25px;
+
+}
+
+
+
+.caixa p{
+
+color:white;
+
+font-size:28px;
+
+margin-bottom:40px;
+
+}
+
+
+
+.botoes{
+
+display:flex;
+
+gap:20px;
+
+}
+
+
+
+button{
+
+padding:18px 40px;
+
+border:none;
+
+border-radius:15px;
+
+cursor:pointer;
+
+font-size:22px;
+
+background:#ffb6c1;
+
+}
+
+
+
+
+/* =========================
+POPUP
+========================= */
+
+
+#erro{
+
+display:none;
+
+position:fixed;
+
+inset:0;
+
+background:rgba(0,0,0,.4);
+
+justify-content:center;
+
+align-items:center;
+
+z-index:1000;
+
+}
+
+
+
+.popup{
+
+background:white;
+
+width:350px;
+
+padding:30px;
+
+border-radius:20px;
+
+text-align:center;
+
+position:relative;
+
+}
+
+
+
+.popup h2{
+
+color:#ff5f95;
+
+}
+
+
+
+.popup p{
+
+color:black;
+
+margin-top:10px;
+
+}
+
+
+
+#fechar{
+
+position:absolute;
+
+top:10px;
+
+right:10px;
+
+background:none;
+
+padding:5px;
+
+}
+
+
+
+
+
+/* =========================
+FORMULARIO
+========================= */
+
+
+#formulario{
+
+display:none;
+
+position:fixed;
+
+inset:0;
+
+background:rgba(0,0,0,.4);
+
+justify-content:center;
+
+align-items:center;
+
+}
+
+
+
+.form-box{
+
+width:550px;
+
+background:white;
+
+padding:30px;
+
+border-radius:20px;
+
+display:flex;
+
+flex-direction:column;
+
+gap:15px;
+
+text-align:center;
+
+}
+
+
+
+.form-box h2{
+
+color:#ff5f95;
+
+}
+
+
+
+.form-box input{
+
+padding:12px;
+
+border:1px solid #ccc;
+
+border-radius:10px;
+
+font-size:16px;
+
+}
+
+
+
+#respostaNome,
+#respostaPerfeicao,
+#mensagemFinal{
+
+color:#ff5f95;
+
+}
+
+
+
+hr{
+
+border:none;
+
+border-top:1px solid #ddd;
+
+margin:10px 0;
+
+}
+
+
+
+#prosseguirArea{
+
+display:none;
+
+flex-direction:column;
+
+align-items:center;
+
+gap:15px;
+
+margin-top:10px;
+
+}
+
+
+
+
+
+/* =========================
+PEONIA
+========================= */
+
+
+#cenaPeonia{
+
+display:none;
+
+position:fixed;
+
+inset:0;
+
+overflow:hidden;
+
+
+background:
+
+linear-gradient(
+180deg,
+#ffe8f5,
+#f5d7ff
+);
+
+
+}
+
+
+
+#chao{
+
+position:absolute;
+
+bottom:0;
+
+width:100%;
+
+height:120px;
+
+
+background:
+
+linear-gradient(
+#86c96b,
+#4f9b55
+);
+
+
+}
+
+
+
+#semente{
+
+position:absolute;
+
+width:25px;
+
+height:25px;
+
+background:#6b4028;
+
+border-radius:50%;
+
+
+left:50%;
+
+top:-40px;
+
+}
+
+
+
+#planta{
+
+position:absolute;
+
+left:50%;
+
+bottom:120px;
+
+transform:translateX(-50%);
+
+width:1px;
+
+height:280px;
+
+}
+
+
+
+/* =========================
+CAULE
+========================= */
+
+
+#caule-svg{
+
+position:absolute;
+
+left:50%;
+
+bottom:0;
+
+transform:translateX(-50%);
+
+width:160px;
+
+height:280px;
+
+overflow:visible;
+
+clip-path:inset(100% 0 0 0);
+
+}
+
+
+
+#caule-path{
+
+fill:none;
+
+stroke-width:16;
+
+stroke-linecap:round;
+
+}
+
+
+
+.raiz{
+
+fill:none;
+
+stroke-linecap:round;
+
+}
+
+
+
+#folhaEsquerda,
+#folhaDireita{
+
+position:absolute;
+
+opacity:0;
+
+width:100px;
+
+height:45px;
+
+background:
+
+linear-gradient(
+90deg,
+#6fcf70,
+#246b3b
+);
+
+}
+
+
+
+#folhaEsquerda{
+
+left:-90px;
+
+top:140px;
+
+border-radius:
+
+100% 0 100% 0;
+
+transform:rotate(-35deg);
+
+}
+
+
+
+#folhaDireita{
+
+left:0;
+
+top:100px;
+
+border-radius:
+
+0 100% 0 100%;
+
+transform:rotate(35deg);
+
+}
+
+
+
+/* BOTÃO DA FLOR */
+
+
+#botaoFlor{
+
+position:absolute;
+
+left:50%;
+
+top:-80px;
+
+transform:
+
+translateX(-50%)
+scale(0);
+
+width:90px;
+
+height:90px;
+
+border-radius:50%;
+
+background:
+
+radial-gradient(
+circle,
+#ffb6d9,
+#d85a9b
+);
+
+}
+
+
+
+/* =========================
+PEÔNIA
+========================= */
+
+
+#flor{
+
+position:absolute;
+
+left:50%;
+
+top:-150px;
+
+width:280px;
+
+height:280px;
+
+transform:
+translateX(-50%)
+scale(0);
+
+transform-origin:center bottom;
+
+}
+
+
+
+.petala-ext{
+
+position:absolute;
+
+width:118px;
+
+height:150px;
+
+left:50%;
+
+top:50%;
+
+transform-origin:center bottom;
+
+border-radius:50% 50% 48% 48%;
+
+background:
+
+radial-gradient(
+circle at 48% 22%,
+#ffe9f3 0%,
+#ffb8d8 35%,
+#f17fb6 65%,
+#d6589a 100%
+);
+
+box-shadow:
+
+inset 0 -6px 12px rgba(170,60,110,.18),
+inset 0 5px 9px rgba(255,255,255,.35);
+
+filter:
+
+drop-shadow(0 3px 4px rgba(150,40,90,.15));
+
+}
+
+
+.pe1{transform:translate(-50%,-80%) rotate(0deg) scale(1);}
+.pe2{transform:translate(-50%,-80%) rotate(45deg) scale(.96);}
+.pe3{transform:translate(-50%,-80%) rotate(90deg) scale(1);}
+.pe4{transform:translate(-50%,-80%) rotate(135deg) scale(.94);}
+.pe5{transform:translate(-50%,-80%) rotate(180deg) scale(1);}
+.pe6{transform:translate(-50%,-80%) rotate(225deg) scale(.96);}
+.pe7{transform:translate(-50%,-80%) rotate(270deg) scale(1);}
+.pe8{transform:translate(-50%,-80%) rotate(315deg) scale(.94);}
+
+
+
+.petala-med{
+
+position:absolute;
+
+width:84px;
+
+height:108px;
+
+left:50%;
+
+top:50%;
+
+transform-origin:center bottom;
+
+border-radius:50% 50% 45% 45%;
+
+background:
+
+radial-gradient(
+circle at 50% 26%,
+#fff4f9 0%,
+#ffc2dd 38%,
+#ff85b8 72%,
+#e2599a 100%
+);
+
+box-shadow:
+
+inset 0 -5px 9px rgba(180,50,100,.22),
+inset 0 4px 7px rgba(255,255,255,.45);
+
+}
+
+
+.pm1{transform:translate(-50%,-70%) rotate(22deg) scale(1);}
+.pm2{transform:translate(-50%,-70%) rotate(67deg) scale(.95);}
+.pm3{transform:translate(-50%,-70%) rotate(112deg) scale(1);}
+.pm4{transform:translate(-50%,-70%) rotate(157deg) scale(.95);}
+.pm5{transform:translate(-50%,-70%) rotate(202deg) scale(1);}
+.pm6{transform:translate(-50%,-70%) rotate(247deg) scale(.95);}
+.pm7{transform:translate(-50%,-70%) rotate(292deg) scale(1);}
+.pm8{transform:translate(-50%,-70%) rotate(337deg) scale(.95);}
+
+
+
+.petala-int{
+
+position:absolute;
+
+width:50px;
+
+height:64px;
+
+left:50%;
+
+top:50%;
+
+transform-origin:center bottom;
+
+border-radius:50% 50% 45% 45%;
+
+background:
+
+radial-gradient(
+circle at 50% 28%,
+#ffeef6 0%,
+#ffaed3 40%,
+#f56fa8 80%,
+#de4d8c 100%
+);
+
+box-shadow:
+
+inset 0 -4px 7px rgba(190,60,110,.25),
+inset 0 3px 5px rgba(255,255,255,.5);
+
+}
+
+
+.pi1{transform:translate(-50%,-62%) rotate(10deg) scale(1);}
+.pi2{transform:translate(-50%,-62%) rotate(62deg) scale(.94);}
+.pi3{transform:translate(-50%,-62%) rotate(114deg) scale(1);}
+.pi4{transform:translate(-50%,-62%) rotate(166deg) scale(.94);}
+.pi5{transform:translate(-50%,-62%) rotate(218deg) scale(1);}
+.pi6{transform:translate(-50%,-62%) rotate(270deg) scale(.94);}
+.pi7{transform:translate(-50%,-62%) rotate(322deg) scale(1);}
+
+
+
+.miolo{
+
+position:absolute;
+
+left:50%;
+
+top:50%;
+
+width:56px;
+
+height:56px;
+
+border-radius:50%;
+
+transform:translate(-50%,-50%);
+
+background:
+
+radial-gradient(
+circle,
+#fff3b0 0%,
+#ffd24d 45%,
+#f0a500 100%
+);
+
+box-shadow:
+
+0 0 12px rgba(255,180,0,.5),
+inset 0 -4px 8px rgba(190,110,0,.3);
+
+z-index:5;
+
+}
+
+
+.estame{
+
+position:absolute;
+
+left:50%;
+
+top:50%;
+
+width:4px;
+
+height:16px;
+
+background:#e8920a;
+
+border-radius:2px 2px 0 0;
+
+transform-origin:bottom center;
+
+z-index:6;
+
+}
+
+
+.estame::after{
+
+content:"";
+
+position:absolute;
+
+top:-4px;
+
+left:-2.5px;
+
+width:9px;
+
+height:9px;
+
+border-radius:50%;
+
+background:
+
+radial-gradient(
+circle,
+#fff0a0,
+#e8920a
+);
+
+}
+
+
+
+/* =========================
+CENA DA CARTA
+========================= */
+
+#cenaCarta{
+  display:none;
+  position:fixed;
+  inset:0;
+  justify-content:center;
+  align-items:center;
+  background: linear-gradient(180deg,#ffe8f5,#f5d7ff);
+  z-index:500;
+}
+
+/* ---- envelope fechado ---- */
+
+#envelopeFechado{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:18px;
+  cursor:pointer;
+}
+
+.envelope-corpo{
+  position:relative;
+  width:300px;
+  height:190px;
+  background:#ffc2dd;
+  border-radius:10px;
+  box-shadow:0 15px 30px rgba(0,0,0,.25);
+  animation:flutuar 2.5s ease-in-out infinite;
+}
+
+.envelope-aba{
+  position:absolute;
+  top:0;
+  left:0;
+  width:0;
+  height:0;
+  border-left:150px solid transparent;
+  border-right:150px solid transparent;
+  border-top:100px solid #ff8fc0;
+  border-radius:10px 10px 0 0;
+}
+
+.selo{
+  position:absolute;
+  top:78px;
+  left:50%;
+  transform:translateX(-50%);
+  width:50px;
+  height:50px;
+  background:white;
+  border-radius:50%;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  font-size:24px;
+  box-shadow:0 4px 10px rgba(0,0,0,.2);
+}
+
+.dicaClique{
+  color:#a83d6b;
+  font-size:18px;
+}
+
+@keyframes flutuar{
+  0%,100%{ transform:translateY(0); }
+  50%{ transform:translateY(-10px); }
+}
+
+/* ---- carta aberta ---- */
+
+#cartaAberta{
+  display:none;
+  justify-content:center;
+  align-items:center;
+}
+
+.folha-carta{
+  width:650px;
+  max-width:90vw;
+  background:white;
+  border-radius:16px;
+  padding:30px;
+  box-shadow:0 20px 40px rgba(0,0,0,.25);
+
+  display:flex;
+  align-items:center;
+  gap:25px;
+}
+
+/* ---- galeria de fotos revezando ---- */
+
+#galeriaCarta{
+  position:relative;
+  width:300px;
+  height:400px;
+  flex-shrink:0;
+  border-radius:12px;
+  overflow:hidden;
+}
+
+.fotoSlide{
+  position:absolute;
+  top:0;
+  left:0;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  opacity:0;
+  transition:opacity 1s ease-in-out;
+}
+
+.fotoSlide.ativa{
+  opacity:1;
+}
+
+#mensagemCarta{
+  color:#a83d6b;
+  font-size:12px;
+  line-height:1.6;
+  text-align:left;
+}
